@@ -14,4 +14,10 @@ public class MemoResponseDto {
         this.contents = put.getContents();
         this.username = put.getUsername();
     }
+
+    public MemoResponseDto(Long id, String username, String contents) {
+        this.id = id;
+        this.username = username;
+        this.contents = contents;
+    }
 }
